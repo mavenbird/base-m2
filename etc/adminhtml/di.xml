@@ -23,7 +23,11 @@
     <type name="Magento\Backend\Block\Menu">
         <plugin name="Mavenbird_Core:menu" type="Mavenbird\Core\Plugin\Backend\Block\Menu"/>
     </type>
-     <type name="Magento\Backend\App\Action">
+     <!-- blocked module: its "Enable" config fields show No and cannot be saved as Yes -->
+    <type name="Magento\Config\Model\Config">
+        <plugin name="mavenbird_license_config_enable_guard" type="Mavenbird\Core\Plugin\Adminhtml\ConfigEnableGuard"/>
+    </type>
+    <type name="Magento\Backend\App\Action">
         <plugin name="mavenbird_license_status_message" type="Mavenbird\Core\Plugin\Adminhtml\MessagePlugin" sortOrder="10"/>
     </type>
 </config>

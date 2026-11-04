@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Setup/Declaration/Schema/etc/schema.xsd">
+    <!-- Second copy of the license state (the other two: core_config_data and a cache entry). See Model\LicenseGuard. -->
+    <table name="mavenbird_license_state" resource="default" engine="innodb" comment="Mavenbird license state (signed)">
+        <column xsi:type="varchar" name="module_name" nullable="false" length="128" comment="Lower-case module name"/>
+        <column xsi:type="varchar" name="status" nullable="false" length="16" comment="valid / warning / blocked"/>
+        <column xsi:type="smallint" name="block" unsigned="true" nullable="false" default="0" comment="block_module flag"/>
+        <column xsi:type="int" name="checked_at" unsigned="true" nullable="false" default="0" comment="Last successful license check"/>
+        <column xsi:type="varchar" name="domain" nullable="false" length="255" default="" comment="Domain that was validated"/>
+        <column xsi:type="varchar" name="seal" nullable="false" length="64" comment="HMAC seal of the row"/>
+        <constraint xsi:type="primary" referenceId="PRIMARY">
+            <column name="module_name"/>
+        </constraint>
+    </table>
+</schema>
