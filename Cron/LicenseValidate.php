@@ -25,8 +25,8 @@ use Mavenbird\Core\Model\LicenseEnforcer;
 
 class LicenseValidate
 {
-    const API_URL = 'https://mbnew-store.mavenbird.in/rest/V1/license/validate';
-    const API_BATCH_URL = 'https://mbnew-store.mavenbird.in/rest/V1/license/validate-batch';
+    const API_URL = 'https://store.mavenbird.com/rest/V1/license/validate';
+    const API_BATCH_URL = 'https://store.mavenbird.com/rest/V1/license/validate-batch';
 
     protected $storeManager;
     protected $scopeConfig;

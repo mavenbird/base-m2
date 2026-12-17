@@ -65,7 +65,7 @@ class MessagePlugin
                 $this->messageManager->addWarningMessage(
                     'Mavenbird Notice - ' . LicenseGuardHelper::label($moduleName) . ': the license server could not be '
                     . 'reached for more than ' . LicenseGuard::GRACE_DAYS . ' days. The module keeps working; please '
-                    . 'check that this server can reach https://www.mavenbird.com.'
+                    . 'check that this server can reach https://store.mavenbird.com.'
                 );
             }
         }
